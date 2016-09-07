@@ -1,5 +1,5 @@
 # Sieve
-## Crafting-Rezepte:
+## Aus den obigen Items bekommt man mit welcher Chance?:
 | Dirt  | Gravel | Sand | Dust | Soul Sand |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2x Stones (100%) | Feuerstein (25%) | Eisenerz (5%) | Knochenmehl (20%) | Netherquarz (100%) |
