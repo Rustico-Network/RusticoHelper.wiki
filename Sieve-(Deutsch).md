@@ -1,6 +1,6 @@
 # Sieve
 ## Aus den obigen Items bekommt man mit welcher Chance?:
-| Dirt  | Gravel | Sand | Dust | Soul Sand |
+| Erde | Kies | Sand | Dust | Seelensand |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2x Stones (100%) | Feuerstein (25%) | Eisenerz (5%) | Knochenmehl (20%) | Netherquarz (100%) |
 | 2x Stones (50%) | Kohle (13%) | Kaktus (3%) | Redstone (13%) | Netherwarze (5%) |
