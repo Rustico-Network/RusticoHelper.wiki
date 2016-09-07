@@ -1,0 +1,1 @@
+Für mehr Hilfe oder zum melden eines Bugs, bitte hier ein Ticket erstellen: [Senden](https://github.com/Rustico-Network/RusticoHelper/issues/new)
