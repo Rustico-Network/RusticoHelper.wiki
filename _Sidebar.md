@@ -1,4 +1,4 @@
-**[Download Rustico Helper](Downloads)**<br><br>
+**[Download Rustico Helper](Download)**<br><br>
 --- Deutsch ---<br>
 [[Sieve (Deutsch)]]<br>
 [[Hammer (Deutsch)]]<br><br>
